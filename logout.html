@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport"content="width=device-width,initial-scale=1">
+<title>Logout — University Portal</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body {
+    background: 
+      linear-gradient(rgba(15, 23, 41, 0.8), rgba(15, 23, 41, 0.9)), 
+      url('image/sho.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+  }
+  .card {
+    backdrop-filter: blur(10px);
+    background: rgba(11, 18, 32, 0.8) !important;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+ <div class="nav container">
+ <div class="brand">University Portal</div>
+ <div class="navlinks">
+ <a href="index.html">Home</a>
+ <a href="about.html">About</a>
+ <a href="gallery.html">Gallery</a>
+ <a href="contact.html">Contact</a>
+ <a href="login.html">Login</a>
+ </div>
+ </div>
+ <div class="container">
+ <div class="card" style="margin-top:18px">
+ <h1>You have been logged out</h1>
+ <p style="color:var(--muted)">Thanks for visiting. <a href="index.html">Return 
+home</a></p>
+ </div>
+ </div>
+ 
+<script>sessionStorage.removeItem('univ_user');setTimeout(()=>location.href='index.html',1400)</script>
+</body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8">
+    <meta name="viewport" content="width=device￾width,initial-scale=1">
+    <title>Login — University Portal</title><link rel="stylesheet"href="css/style.css">
+<style>
+  body {
+    /* Keeps your original gradient but layers the book image on top */
+    background: 
+      linear-gradient(rgba(42, 14, 71, 0.721), rgba(5, 93, 137, 0.95)), 
+      url('image/book.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 50vh;
+  }
+
+  /* Centering the login card on the screen for better look */
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40vh;
+  }
+</style>
+
+</head>
+<body>
+ <div class="nav container">
+ <div class="brand">University Portal</div>
+ <div class="navlinks">
+ <a href="index.html">Home</a>
+ <a href="about.html">About</a>
+ <a href="gallery.html">Gallery</a>
+ <a href="contact.html">Contact</a>
+ <a href="login.html">Login</a>
+ </div>
+ </div>
+ <div class="container">
+ <div style="max-width:420px;margin:auto;margin-top:28px">
+ <div class="card">
+ <h2>Student Login</h2>
+ <form id="loginForm">
+ <div class="form-row"><label for="username">Username</label><input
+id="username" type="text" required></div>
+ <div class="form-row"><label for="password">Password</label><input
+id="password" type="password" required></div>
+ <button class="btn" type="submit">Login</button>
+ </form>
+ <p style="color:var(--muted);margin-top:10px">Demo users: 
+<strong>student/student123</strong> or <strong>admin/admin123</strong></p>
+ </div>
+ </div>
+ </div>
+ <script src="js/main.js"></script>
+</body>
+</html>
